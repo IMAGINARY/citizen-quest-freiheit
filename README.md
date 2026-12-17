@@ -21,7 +21,7 @@ server.
 
 ## Credits
 
-- **Story:** TBA
+- **Story:** Eric Londaits, Bianca Violet, Andreas Matt, Tabea Bacher, Christiane Görgen, and Elisabeth Schaber.
 - **Images:** TBA
 - **Game engine:** Eric Londaits and Christian Stussak (see [Citizen Quest](https://github.com/IMAGINARY/citizen-quest)).
 
